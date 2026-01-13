@@ -1,0 +1,136 @@
+.app-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding: 1.5rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.app-header h1 {
+    font-family: 'Shippori Mincho', serif;
+    color: rgba(255, 255, 255, 0.7);
+    /* Subtle title, not shouting */
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    font-weight: 400;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-wrapper {
+    width: 100%;
+    transition: opacity 0.5s ease;
+}
+
+.card-wrapper.fade-out {
+    opacity: 0;
+    transform: translateY(5px);
+}
+
+.card-wrapper.fade-in {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.action-buttons {
+    display: flex;
+    gap: 2rem;
+    margin-top: 3rem;
+    align-items: center;
+}
+
+/* classy metallic/glass buttons */
+.btn-primary {
+    background: transparent;
+    border: 1px solid var(--accent-gold);
+    border-radius: 4px;
+    /* More squared off, classy */
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+    font-family: 'Shippori Mincho', serif;
+    color: var(--accent-gold);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    letter-spacing: 0.1em;
+    backdrop-filter: blur(2px);
+}
+
+.btn-primary:hover {
+    background: rgba(197, 160, 101, 0.1);
+    box-shadow: 0 0 10px rgba(197, 160, 101, 0.2);
+}
+
+.btn-primary:active {
+    transform: scale(0.98);
+}
+
+.btn-icon {
+    background: transparent;
+    border: none;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: rgba(255, 255, 255, 0.5);
+    /* Make them simulate etched glass or coaster vibe? Keep simple for now */
+}
+
+.btn-icon:hover {
+    color: var(--accent-gold);
+    transform: translateY(-2px);
+}
+
+.btn-icon.active {
+    color: #d15d5d;
+    /* Muted red, not bright red */
+}
+
+.favorites-preview {
+    margin-top: 3rem;
+    padding: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    /* Very subtle divider */
+}
+
+.favorites-preview h2 {
+    font-size: 0.9rem;
+    color: rgba(197, 160, 101, 0.7);
+    /* Muted gold */
+    margin-bottom: 1rem;
+    font-weight: 400;
+    text-align: center;
+    letter-spacing: 0.1em;
+}
+
+.fav-scroll {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    max-height: 120px;
+    overflow-y: auto;
+    /* Scrollbar styling could be needed */
+}
+
+.fav-item {
+    font-family: 'Shippori Mincho', serif;
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.6);
+    text-align: center;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
+}

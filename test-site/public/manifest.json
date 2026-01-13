@@ -1,0 +1,16 @@
+{
+    "name": "ポケットに妄言を",
+    "short_name": "妄言",
+    "description": "スマホのホーム画面や通知画面に妄言を送るアプリ",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#0a0a0a",
+    "theme_color": "#0a0a0a",
+    "icons": [
+        {
+            "src": "/favicon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml"
+        }
+    ]
+}

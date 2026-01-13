@@ -1,0 +1,44 @@
+:root {
+    --bg-color: #1a100c;
+    /* Deep darker wood tone base */
+    --text-color: #e0d0c0;
+    /* Softer warm white for UI text */
+    --accent-gold: #c5a065;
+    /* Muted gold for accents */
+    --paper-color: #fcfbf8;
+    /* Cream paper */
+    --ink-color: #2b2b2b;
+    /* Dark ink */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Shippori Mincho', serif;
+    /* Default to Mincho for the vibe */
+    overflow-x: hidden;
+    min-height: 100vh;
+
+    /* Wood texture abstraction + Pink ambient light */
+    background-image:
+        /* Subtle pink ambient light from top-center */
+        radial-gradient(circle at 50% 10%, rgba(200, 100, 120, 0.15) 0%, transparent 80%),
+        /* Dark vignetting for moodiness */
+        radial-gradient(circle at center, transparent 0%, #080402 120%),
+        /* Wood grain simulation (linear gradients) */
+        repeating-linear-gradient(90deg, #1a100c 0px, #1a100c 10px, #1e130e 12px, #1a100c 16px);
+    background-attachment: fixed;
+}
+
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}

@@ -1,0 +1,74 @@
+.mogen-card-container {
+  perspective: 1000px;
+  width: 100%;
+  max-width: 320px;
+  margin: 2rem auto;
+  display: flex;
+  justify-content: center;
+}
+
+.mogen-card {
+  width: 100%;
+  min-height: 440px;
+  /* Slightly taller for elegance */
+  background-color: #fdfcf8;
+  /* Richer cream */
+
+  /* High-quality matte texture effect using multiple gradients */
+  background-image:
+    /* Subtle noise/grain */
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E"),
+    /* Soft vignette for depth */
+    radial-gradient(circle at center, transparent 40%, rgba(160, 140, 120, 0.05) 100%);
+
+  /* Thick card styling */
+  box-shadow:
+    /* Slight inner shadow for paper feel */
+    inset 0 0 20px rgba(230, 220, 200, 0.5),
+    /* Edge highlight */
+    0 1px 0 rgba(255, 255, 255, 0.8) inset,
+    /* Deep soft ambient shadow for "resting on table" */
+    0 10px 20px -5px rgba(0, 0, 0, 0.4),
+    0 20px 40px -10px rgba(0, 0, 0, 0.3);
+
+  border-radius: 4px;
+  /* Just slightly softened corners, like heavy cardstock */
+  padding: 4rem 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+
+  /* Natural rotation */
+  transform: rotate(-1deg);
+  transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+
+  /* Matte finish - no shine */
+  -webkit-font-smoothing: antialiased;
+}
+
+.mogen-text {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 2.2;
+  /* Very airy line height */
+  color: #2b2623;
+  /* Softer ink color, not pure black */
+  text-align: center;
+  letter-spacing: 0.08em;
+
+  /* Letterpress effect (pressed into paper) */
+  text-shadow: 0 1px 1px rgba(255, 255, 255, 0.8), 0 -1px 0 rgba(0, 0, 0, 0.02);
+}
+
+/* Hover: Lift slightly */
+.mogen-card-container:hover .mogen-card {
+  transform: rotate(0deg) scale(1.02) translateY(-2px);
+  box-shadow:
+    inset 0 0 20px rgba(230, 220, 200, 0.5),
+    0 1px 0 rgba(255, 255, 255, 0.8) inset,
+    0 15px 30px -5px rgba(0, 0, 0, 0.45),
+    0 30px 60px -10px rgba(0, 0, 0, 0.35);
+}
